@@ -1,0 +1,159 @@
+
+
+:root {
+    --bg: #f4f6f8;
+    --card: #ffffff;
+    --primary: #1f3a5f;
+    --text: #333;
+
+    --js: #f7df1e; 
+    --py: #3776ab; 
+    --java: #f89820; 
+    --ts: #3178c6; 
+    --go: #00ADD8; 
+    --rust: #ce422b; 
+    --kotlin: #7f52ff; 
+    --swift: #f05138;
+    --php: #777bb4; 
+    --ruby: #cc342d; 
+    
+}
+
+body.dark {
+    --bg: #0f172a;
+    --card: #1e293b;
+    --primary: #38bdf8;
+    --text: #e2e8f0;
+}
+
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    margin: 0;
+    padding: 20px;
+    transition: 0.3s;
+}
+
+h1 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.controls {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    justify-content: space-between;
+    margin-bottom: 15px;
+}
+
+input, select, button {
+    padding: 10px;
+    border-radius: 8px;
+    border: none;
+}
+
+button {
+    cursor: pointer;
+}
+
+.table-container {
+    background: var(--card);
+    border-radius: 12px;
+    overflow-x: auto;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 1100px;
+}
+
+th {
+    background: var(--primary);
+    color: white;
+    padding: 12px;
+}
+
+td {
+    padding: 10px;
+    text-align: center;
+    border-bottom: 1px solid rgba(0,0,0,0.05);
+}
+
+tr:hover {
+    background: rgba(0,0,0,0.05);
+}
+
+/* ICONOS */
+
+.logo{
+    font-size:30px;
+    transition:.35s;
+    cursor:pointer;
+    filter:drop-shadow(0 4px 8px rgba(0,0,0,.25));
+}
+
+.logo:hover{
+    transform:scale(1.50) rotate(-8deg);
+}
+
+/* Colores */
+
+.js{ color: var(--js);}
+
+.python{ color:var(--py);}
+
+.java{ color:var(--java); }
+
+.ts{ color: var(--ts); }
+
+.go{ color:var(--go); }
+
+.rust{ color: var(--rust); }
+
+.kotlin{ color: var(--kotlin); }
+
+.swift{ color: var(--swift); }
+
+.php{ color: var(--php); }
+
+.ruby{ color: var(--ruby); }
+
+
+.badge {
+    padding: 4px 8px;
+    border-radius: 6px;
+    font-size: 12px;
+}
+
+.high { background: #22c55e; color: white;}
+.medium {background: #faccc15; }
+.low { background: #ef4444; color: white;}
+
+.top {
+    background: rgba(255, 215, 0, 0.2 );
+    font-weight: bold;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

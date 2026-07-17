@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <link rel="stylesheet" href="estilos.css">
+    <title>Lenguajes más demandados</title>
+</head>
+<body>
+    
+              <h1>💻 Lenguajes con Mayor Demanda</h1>
+
+<div class="controls">
+<input type="text" id="search" placeholder="Buscar lenguaje o framework...">
+
+<select id="filterType">
+<option value="">Tipo</option>
+<option>Frontend</option>
+<option>Backend</option>
+<option>Fullstack</option>
+<option>Móvil</option>
+</select>
+
+<select id="filterDemand">
+<option value="">Demanda</option>
+<option>Alta</option>
+<option>Media</option>
+<option>Baja</option>
+</select>
+
+<button onclick="toggleDark()">🌙 Modo</button>
+</div>
+
+<div class="table-container">
+<table>
+
+<thead>
+<tr>
+<th>#</th>
+<th>Logo</th>
+<th>Lenguaje</th>
+<th>Uso</th>
+<th>Frameworks</th>
+<th>Demanda</th>
+<th>Tendencia</th>
+<th>Región</th>
+<th>Tipo</th>
+</tr>
+</thead>
+
+<tbody id="tbody">
+
+<tr class="top">
+<td>1</td>
+ <td><i class="fa-brands fa-js logo js"></i></td>
+<td>JavaScript</td>
+<td>Web</td>
+<td>React, Vue</td>
+<td><span class="badge high">Alta</span></td>
+<td>🔥 Creciendo</td>
+<td>Global</td>
+<td>Frontend</td>
+</tr>
+
+<tr class="top">
+<td>2</td>
+ <td><i class="fa-brands fa-python logo python"></i></td>
+<td>Python</td>
+<td>IA / Backend</td>
+<td>Django, FastAPI</td>
+<td><span class="badge high">Alta</span></td>
+<td>🚀 Muy alta</td>
+<td>Global</td>
+<td>Fullstack</td>
+</tr>
+
+<tr class="top">
+<td>3</td>
+ <td><i class="fa-brands fa-java logo java"></i></td>
+<td>Java</td>
+<td>Empresas</td>
+<td>Spring</td>
+<td><span class="badge high">Alta</span></td>
+<td>📊 Estable</td>
+<td>Europa</td>
+<td>Backend</td>
+</tr>
+
+<tr class="top">
+<td>4</td>
+ <td><i class="fa-solid fa-code logo ts"></i></td>
+<td>TypeScript</td>
+<td>Web</td>
+<td>Angular</td>
+<td><span class="badge high">Alta</span></td>
+<td>🔥 Creciendo</td>
+<td>Global</td>
+<td>Fullstack</td>
+</tr>
+
+<tr>
+<td>5</td>
+ <td><i class="fa-solid fa-gears logo go"></i></td>
+<td>Go</td>
+<td>Backend</td>
+<td>Gin</td>
+<td><span class="badge high">Alta</span></td>
+<td>🚀 Subiendo</td>
+<td>USA</td>
+<td>Backend</td>
+</tr>
+
+<tr>
+<td>6</td>
+ <td><i class="fa-solid fa-microchip logo rust"></i></td>
+<td>Rust</td>
+<td>Sistemas</td>
+<td>Actix</td>
+<td><span class="badge medium">Media</span></td>
+<td>🚀 Alta</td>
+<td>Global</td>
+<td>Backend</td>
+</tr>
+
+<tr>
+<td>7</td>
+ <td><i class="fa-solid fa-mobile-screen-button logo kotlin"></i></td>
+<td>Kotlin</td>
+<td>Android</td>
+<td>Ktor</td>
+<td><span class="badge high">Alta</span></td>
+<td>🔥 Creciendo</td>
+<td>Global</td>
+<td>Móvil</td>
+</tr>
+
+<tr>
+<td>8</td>
+<td><i class="fa-brands fa-swift logo swift"></i></td>
+<td>Swift</td>
+<td>iOS</td>
+<td>SwiftUI</td>
+<td><span class="badge high">Alta</span></td>
+<td>📊 Estable</td>
+<td>USA</td>
+<td>Móvil</td>
+</tr>
+
+<tr>
+<td>9</td>
+ <td><i class="fa-brands fa-php logo php"></i></td>
+<td>PHP</td>
+<td>Web</td>
+<td>Laravel</td>
+<td><span class="badge medium">Media</span></td>
+<td>📉 Bajando</td>
+<td>LATAM</td>
+<td>Backend</td>
+</tr>
+
+<tr>
+<td>10</td>
+ <td><i class="fa-solid fa-gem logo ruby"></i></td>
+<td>Ruby</td>
+<td>Web</td>
+<td>Rails</td>
+<td><span class="badge low">Baja</span></td>
+<td>📉 Bajando</td>
+<td>USA</td>
+<td>Backend</td>
+</tr>
+
+</tbody>
+</table>
+</div>
+
+
+<script src="script.js"></script>
+</body>
+</html>
+
+
